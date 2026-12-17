@@ -1,0 +1,6 @@
+{
+  "name": "ملف الخليج الرياضي: علي مثنى حسن",
+  "description": "تغطية صحفية وملف تعريفي شامل لمسيرة المهاجم العراقي علي مثنى حسن مع نادي القوة الجوية والمنتخب العراقي — منشور منذ 2023.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
